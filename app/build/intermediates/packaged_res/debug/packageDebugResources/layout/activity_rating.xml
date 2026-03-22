@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="dev.sharely.app.RatingActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/default_padding">
+
+        <!-- Back button -->
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/rating_BTN_back"
+            android:layout_width="@dimen/avatar_size_small"
+            android:layout_height="@dimen/avatar_size_small"
+            android:padding="@dimen/tiny_padding"
+            android:src="@drawable/ic_back"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/text_primary" />
+
+        <!-- Title -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/rating_LBL_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/default_margin"
+            android:gravity="center"
+            android:text="@string/rate_your_experience"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_size_title"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rating_BTN_back"
+            tools:text="Rate your experience" />
+
+        <!-- User avatar -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/rating_CV_avatar"
+            android:layout_width="@dimen/rating_avatar_size"
+            android:layout_height="@dimen/rating_avatar_size"
+            android:layout_marginTop="@dimen/default_margin"
+            app:cardCornerRadius="48dp"
+            app:cardElevation="@dimen/default_elevation"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rating_LBL_title">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/rating_IMG_avatar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/unavailable_photo" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- User name -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/rating_LBL_userName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/small_padding"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_size_subtitle"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rating_CV_avatar"
+            tools:text="Sarah M." />
+
+        <!-- Subtitle -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/rating_LBL_subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/tiny_padding"
+            android:text="@string/how_was_your_experience_with"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_size_body"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rating_LBL_userName"
+            tools:text="How was your experience with" />
+
+        <!-- RatingBar -->
+        <RatingBar
+            android:id="@+id/rating_RB_stars"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/default_margin"
+            android:numStars="5"
+            android:progressTint="@color/rating_star"
+            android:stepSize="1.0"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rating_LBL_subtitle" />
+
+        <!-- Tags label -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/rating_LBL_tagsLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/default_margin"
+            android:text="@string/select_tags"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_size_body"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rating_RB_stars"
+            tools:text="Select tags that apply" />
+
+        <!-- Tag chips -->
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/rating_CHIPS_tags"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/small_padding"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rating_LBL_tagsLabel">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/rating_CHIP_onTime"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checkable="true"
+                android:text="@string/tag_on_time"
+                tools:text="On time" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/rating_CHIP_friendly"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checkable="true"
+                android:text="@string/tag_friendly"
+                tools:text="Friendly" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/rating_CHIP_itemAsDescribed"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checkable="true"
+                android:text="@string/tag_item_as_described"
+                tools:text="Item as described" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/rating_CHIP_greatCommunicator"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checkable="true"
+                android:text="@string/tag_great_communicator"
+                tools:text="Great communicator" />
+
+        </com.google.android.material.chip.ChipGroup>
+
+        <!-- Submit button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/rating_BTN_submit"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height"
+            android:layout_marginTop="@dimen/default_margin"
+            android:backgroundTint="@color/primary"
+            android:text="@string/submit_review"
+            android:textColor="@color/text_on_primary"
+            app:cornerRadius="@dimen/button_corner_radius"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rating_CHIPS_tags"
+            tools:text="Submit Review" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

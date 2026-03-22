@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    tools:context=".OnboardingActivity">
+
+    <ScrollView
+        android:id="@+id/onboarding_scroll"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/onboarding_BTN_getStarted"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="@dimen/default_padding">
+
+            <!-- Welcome title -->
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/onboarding_LBL_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/default_margin"
+                android:text="@string/welcome_to_sharely"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/text_size_title"
+                android:textStyle="bold"
+                tools:text="Welcome to Sharely" />
+
+            <!-- Subtitle -->
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/onboarding_LBL_subtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/small_padding"
+                android:text="@string/onboarding_subtitle"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_size_body"
+                tools:text="Set up your profile to start sharing with neighbors" />
+
+            <!-- Profile photo -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="@dimen/profile_photo_size"
+                android:layout_height="@dimen/profile_photo_size"
+                android:layout_marginTop="@dimen/default_margin"
+                app:cardCornerRadius="60dp"
+                app:cardElevation="@dimen/default_elevation">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/onboarding_IMG_photo"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/unavailable_photo" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/onboarding_BTN_addPhoto"
+                        style="@style/Widget.Material3.Button.IconButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        app:icon="@drawable/ic_add_photo"
+                        app:iconGravity="textStart"
+                        app:iconTint="@color/text_hint" />
+
+                </FrameLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.textview.MaterialTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/small_padding"
+                android:text="@string/add_profile_photo"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_size_caption"
+                tools:text="Add Profile Photo" />
+
+            <!-- Name input -->
+            <com.google.android.material.textview.MaterialTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/default_margin"
+                android:text="@string/whats_your_name"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/text_size_subtitle"
+                android:textStyle="bold"
+                tools:text="What's your name?" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/onboarding_TIL_name"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/small_padding">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/onboarding_ET_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/whats_your_name"
+                    android:inputType="textPersonName"
+                    android:maxLines="1" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Search radius -->
+            <com.google.android.material.textview.MaterialTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/default_margin"
+                android:text="@string/search_radius"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/text_size_subtitle"
+                android:textStyle="bold"
+                tools:text="Search Radius" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/onboarding_LBL_radiusValue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/tiny_padding"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_size_body"
+                tools:text="5 km" />
+
+            <com.google.android.material.slider.Slider
+                android:id="@+id/onboarding_SLIDER_radius"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/small_padding"
+                android:stepSize="1.0"
+                android:value="5.0"
+                android:valueFrom="1.0"
+                android:valueTo="10.0"
+                app:thumbColor="@color/primary"
+                app:trackColorActive="@color/primary"
+                app:trackColorInactive="@color/primary_light" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Get Started button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/onboarding_BTN_getStarted"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/button_height"
+        android:layout_marginHorizontal="@dimen/default_margin"
+        android:layout_marginBottom="@dimen/default_margin"
+        android:backgroundTint="@color/primary"
+        android:text="@string/get_started"
+        android:textColor="@color/text_on_primary"
+        app:cornerRadius="@dimen/button_corner_radius"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:text="Get Started" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

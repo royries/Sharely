@@ -1,0 +1,222 @@
+[
+    {
+        "merged": "dev.sharely.app-debug-56:/drawable_ic_requests.xml.flat",
+        "source": "dev.sharely.app-main-58:/drawable/ic_requests.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "dev.sharely.app-main-58:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/layout_fragment_my_items.xml.flat",
+        "source": "dev.sharely.app-main-58:/layout/fragment_my_items.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/drawable_ic_map.xml.flat",
+        "source": "dev.sharely.app-main-58:/drawable/ic_map.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/layout_fragment_discovery.xml.flat",
+        "source": "dev.sharely.app-main-58:/layout/fragment_discovery.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "dev.sharely.app-main-58:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/layout_fragment_profile.xml.flat",
+        "source": "dev.sharely.app-main-58:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "dev.sharely.app-main-58:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/layout_activity_splash_screen.xml.flat",
+        "source": "dev.sharely.app-main-58:/layout/activity_splash_screen.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "dev.sharely.app-main-58:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/layout_my_item_card.xml.flat",
+        "source": "dev.sharely.app-main-58:/layout/my_item_card.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/layout_message_sent.xml.flat",
+        "source": "dev.sharely.app-main-58:/layout/message_sent.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/drawable_ic_add_photo.xml.flat",
+        "source": "dev.sharely.app-main-58:/drawable/ic_add_photo.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/layout_message_received.xml.flat",
+        "source": "dev.sharely.app-main-58:/layout/message_received.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/drawable_bg_distance_badge.xml.flat",
+        "source": "dev.sharely.app-main-58:/drawable/bg_distance_badge.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "dev.sharely.app-main-58:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/drawable_bg_chat_sent.xml.flat",
+        "source": "dev.sharely.app-main-58:/drawable/bg_chat_sent.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/drawable_ic_profile.xml.flat",
+        "source": "dev.sharely.app-main-58:/drawable/ic_profile.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "dev.sharely.app-main-58:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/layout_activity_chat.xml.flat",
+        "source": "dev.sharely.app-main-58:/layout/activity_chat.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/raw_sharing_animation.json.flat",
+        "source": "dev.sharely.app-main-58:/raw/sharing_animation.json"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/drawable_ic_edit.xml.flat",
+        "source": "dev.sharely.app-main-58:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/layout_activity_add_edit_item.xml.flat",
+        "source": "dev.sharely.app-main-58:/layout/activity_add_edit_item.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/drawable_bg_chat_received.xml.flat",
+        "source": "dev.sharely.app-main-58:/drawable/bg_chat_received.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/drawable_ic_discover.xml.flat",
+        "source": "dev.sharely.app-main-58:/drawable/ic_discover.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/drawable_unavailable_photo.xml.flat",
+        "source": "dev.sharely.app-main-58:/drawable/unavailable_photo.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/layout_fragment_requests.xml.flat",
+        "source": "dev.sharely.app-main-58:/layout/fragment_requests.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "dev.sharely.app-main-58:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/drawable_ic_my_items.xml.flat",
+        "source": "dev.sharely.app-main-58:/drawable/ic_my_items.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/color_bottom_nav_color.xml.flat",
+        "source": "dev.sharely.app-main-58:/color/bottom_nav_color.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "dev.sharely.app-main-58:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/layout_activity_home.xml.flat",
+        "source": "dev.sharely.app-main-58:/layout/activity_home.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "dev.sharely.app-main-58:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/layout_activity_item_details.xml.flat",
+        "source": "dev.sharely.app-main-58:/layout/activity_item_details.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/layout_fragment_map.xml.flat",
+        "source": "dev.sharely.app-main-58:/layout/fragment_map.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/drawable_ic_delete.xml.flat",
+        "source": "dev.sharely.app-main-58:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/menu_bottom_nav_menu.xml.flat",
+        "source": "dev.sharely.app-main-58:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "dev.sharely.app-main-58:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "dev.sharely.app-main-58:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/layout_activity_request_confirmation.xml.flat",
+        "source": "dev.sharely.app-main-58:/layout/activity_request_confirmation.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "dev.sharely.app-main-58:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "dev.sharely.app-main-58:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/drawable_bg_availability_badge.xml.flat",
+        "source": "dev.sharely.app-main-58:/drawable/bg_availability_badge.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/layout_request_item.xml.flat",
+        "source": "dev.sharely.app-main-58:/layout/request_item.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "dev.sharely.app-main-58:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/layout_activity_login.xml.flat",
+        "source": "dev.sharely.app-main-58:/layout/activity_login.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "dev.sharely.app-main-58:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "dev.sharely.app-main-58:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/layout_activity_rating.xml.flat",
+        "source": "dev.sharely.app-main-58:/layout/activity_rating.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/layout_item_card.xml.flat",
+        "source": "dev.sharely.app-main-58:/layout/item_card.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/drawable_ic_back.xml.flat",
+        "source": "dev.sharely.app-main-58:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/drawable_ic_launcher_background.xml.flat",
+        "source": "dev.sharely.app-main-58:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/layout_activity_onboarding.xml.flat",
+        "source": "dev.sharely.app-main-58:/layout/activity_onboarding.xml"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "dev.sharely.app-main-58:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "dev.sharely.app-debug-56:/drawable_ic_send.xml.flat",
+        "source": "dev.sharely.app-main-58:/drawable/ic_send.xml"
+    }
+]

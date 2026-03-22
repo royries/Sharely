@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="dev.sharely.app.ChatActivity">
+
+    <!-- Header bar -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/chat_FRAME_header"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/chat_header_height"
+        android:background="@color/background"
+        android:elevation="@dimen/default_elevation"
+        android:paddingHorizontal="@dimen/small_padding"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/chat_BTN_back"
+            android:layout_width="@dimen/avatar_size_small"
+            android:layout_height="@dimen/avatar_size_small"
+            android:padding="@dimen/tiny_padding"
+            android:src="@drawable/ic_back"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/text_primary" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/chat_IMG_avatar"
+            android:layout_width="@dimen/avatar_size_small"
+            android:layout_height="@dimen/avatar_size_small"
+            android:layout_marginStart="@dimen/small_padding"
+            android:scaleType="centerCrop"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@id/chat_BTN_back"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/chat_LBL_userName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/small_padding"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_size_subtitle"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/chat_IMG_avatar"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="Sarah M." />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Pinned request info card -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/chat_CV_requestInfo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/default_margin"
+        android:layout_marginTop="@dimen/small_padding"
+        app:cardCornerRadius="@dimen/default_corner_radius"
+        app:cardElevation="@dimen/default_elevation"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/chat_FRAME_header">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/small_padding">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/chat_IMG_itemPhoto"
+                android:layout_width="@dimen/chat_info_card_image_size"
+                android:layout_height="@dimen/chat_info_card_image_size"
+                android:scaleType="centerCrop"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/chat_LBL_itemTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/small_padding"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/text_size_body"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toStartOf="@id/chat_LBL_statusBadge"
+                app:layout_constraintStart_toEndOf="@id/chat_IMG_itemPhoto"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="Honda Lawnmower" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/chat_LBL_returnDate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/small_padding"
+                android:layout_marginTop="@dimen/tiny_padding"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_size_caption"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/chat_IMG_itemPhoto"
+                app:layout_constraintTop_toBottomOf="@id/chat_LBL_itemTitle"
+                tools:text="Return by: Sunday, 6 PM" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/chat_LBL_statusBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_availability_badge"
+                android:paddingHorizontal="@dimen/badge_padding_horizontal"
+                android:paddingVertical="@dimen/badge_padding_vertical"
+                android:textColor="@color/text_on_primary"
+                android:textSize="@dimen/text_size_caption"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="APPROVED" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Messages RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/chat_RV_messages"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/small_padding"
+        android:clipToPadding="false"
+        android:paddingBottom="@dimen/small_padding"
+        app:layout_constraintBottom_toTopOf="@id/chat_BTN_rate"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/chat_CV_requestInfo"
+        tools:listitem="@layout/message_sent" />
+
+    <!-- Rate button (shown after item returned) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/chat_BTN_rate"
+        style="@style/Widget.Material3.Button.TonalButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/default_margin"
+        android:text="@string/rate_other_user"
+        android:textColor="@color/rating_star"
+        android:visibility="gone"
+        app:cornerRadius="@dimen/button_corner_radius"
+        app:layout_constraintBottom_toTopOf="@id/chat_FRAME_quickActions"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:text="Rate the other user"
+        tools:visibility="visible" />
+
+    <!-- Quick action buttons -->
+    <LinearLayout
+        android:id="@+id/chat_FRAME_quickActions"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/default_padding"
+        android:paddingVertical="@dimen/tiny_padding"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/chat_FRAME_input"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:visibility="visible">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/chat_BTN_onMyWay"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/chat_quick_action_margin"
+            android:text="@string/im_on_my_way"
+            android:textColor="@color/primary"
+            app:cornerRadius="@dimen/button_corner_radius"
+            app:strokeColor="@color/primary" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/chat_BTN_itemReturned"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/item_returned"
+            android:textColor="@color/primary"
+            app:cornerRadius="@dimen/button_corner_radius"
+            app:strokeColor="@color/primary" />
+
+    </LinearLayout>
+
+    <!-- Input bar -->
+    <LinearLayout
+        android:id="@+id/chat_FRAME_input"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/background"
+        android:elevation="@dimen/default_elevation"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/small_padding"
+        android:paddingVertical="@dimen/small_padding"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/chat_BTN_quickToggle"
+            android:layout_width="@dimen/avatar_size_small"
+            android:layout_height="@dimen/avatar_size_small"
+            android:padding="@dimen/tiny_padding"
+            android:src="@android:drawable/ic_input_add"
+            app:tint="@color/primary" />
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/chat_ET_message"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/small_padding"
+            android:layout_weight="1"
+            android:background="@color/chat_received"
+            android:hint="@string/type_a_message"
+            android:maxLines="4"
+            android:padding="@dimen/small_padding"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_size_body" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/chat_BTN_send"
+            style="@style/Widget.Material3.Button.IconButton.Filled"
+            android:layout_width="@dimen/chat_send_button_size"
+            android:layout_height="@dimen/chat_send_button_size"
+            app:backgroundTint="@color/primary"
+            app:cornerRadius="@dimen/button_corner_radius"
+            app:icon="@drawable/ic_send"
+            app:iconTint="@color/white" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

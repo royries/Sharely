@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "dev.sharely.app-mergeDebugResources-55:/layout/activity_add_edit_item.xml",
+        "source": "dev.sharely.app-main-58:/layout/activity_add_edit_item.xml"
+    },
+    {
+        "merged": "dev.sharely.app-mergeDebugResources-55:/layout/activity_splash_screen.xml",
+        "source": "dev.sharely.app-main-58:/layout/activity_splash_screen.xml"
+    },
+    {
+        "merged": "dev.sharely.app-mergeDebugResources-55:/layout/activity_chat.xml",
+        "source": "dev.sharely.app-main-58:/layout/activity_chat.xml"
+    },
+    {
+        "merged": "dev.sharely.app-mergeDebugResources-55:/layout/my_item_card.xml",
+        "source": "dev.sharely.app-main-58:/layout/my_item_card.xml"
+    },
+    {
+        "merged": "dev.sharely.app-mergeDebugResources-55:/layout/fragment_discovery.xml",
+        "source": "dev.sharely.app-main-58:/layout/fragment_discovery.xml"
+    },
+    {
+        "merged": "dev.sharely.app-mergeDebugResources-55:/layout/activity_request_confirmation.xml",
+        "source": "dev.sharely.app-main-58:/layout/activity_request_confirmation.xml"
+    },
+    {
+        "merged": "dev.sharely.app-mergeDebugResources-55:/layout/fragment_requests.xml",
+        "source": "dev.sharely.app-main-58:/layout/fragment_requests.xml"
+    },
+    {
+        "merged": "dev.sharely.app-mergeDebugResources-55:/layout/activity_home.xml",
+        "source": "dev.sharely.app-main-58:/layout/activity_home.xml"
+    },
+    {
+        "merged": "dev.sharely.app-mergeDebugResources-55:/layout/fragment_map.xml",
+        "source": "dev.sharely.app-main-58:/layout/fragment_map.xml"
+    },
+    {
+        "merged": "dev.sharely.app-mergeDebugResources-55:/layout/fragment_profile.xml",
+        "source": "dev.sharely.app-main-58:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "dev.sharely.app-mergeDebugResources-55:/layout/activity_onboarding.xml",
+        "source": "dev.sharely.app-main-58:/layout/activity_onboarding.xml"
+    },
+    {
+        "merged": "dev.sharely.app-mergeDebugResources-55:/layout/item_card.xml",
+        "source": "dev.sharely.app-main-58:/layout/item_card.xml"
+    },
+    {
+        "merged": "dev.sharely.app-mergeDebugResources-55:/layout/activity_rating.xml",
+        "source": "dev.sharely.app-main-58:/layout/activity_rating.xml"
+    },
+    {
+        "merged": "dev.sharely.app-mergeDebugResources-55:/layout/activity_item_details.xml",
+        "source": "dev.sharely.app-main-58:/layout/activity_item_details.xml"
+    },
+    {
+        "merged": "dev.sharely.app-mergeDebugResources-55:/layout/message_sent.xml",
+        "source": "dev.sharely.app-main-58:/layout/message_sent.xml"
+    },
+    {
+        "merged": "dev.sharely.app-mergeDebugResources-55:/layout/fragment_my_items.xml",
+        "source": "dev.sharely.app-main-58:/layout/fragment_my_items.xml"
+    },
+    {
+        "merged": "dev.sharely.app-mergeDebugResources-55:/layout/activity_login.xml",
+        "source": "dev.sharely.app-main-58:/layout/activity_login.xml"
+    },
+    {
+        "merged": "dev.sharely.app-mergeDebugResources-55:/layout/request_item.xml",
+        "source": "dev.sharely.app-main-58:/layout/request_item.xml"
+    },
+    {
+        "merged": "dev.sharely.app-mergeDebugResources-55:/layout/message_received.xml",
+        "source": "dev.sharely.app-main-58:/layout/message_received.xml"
+    }
+]

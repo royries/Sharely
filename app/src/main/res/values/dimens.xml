@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default spacing -->
+    <dimen name="default_padding">16dp</dimen>
+    <dimen name="default_margin">16dp</dimen>
+    <dimen name="default_card_margin">10dp</dimen>
+    <dimen name="small_padding">8dp</dimen>
+    <dimen name="tiny_padding">4dp</dimen>
+
+    <!-- Card dimensions -->
+    <dimen name="default_elevation">4dp</dimen>
+    <dimen name="default_corner_radius">12dp</dimen>
+    <dimen name="card_corner_radius">16dp</dimen>
+
+    <!-- Image dimensions -->
+    <dimen name="item_image_height">200dp</dimen>
+    <dimen name="avatar_size">48dp</dimen>
+    <dimen name="avatar_size_small">36dp</dimen>
+    <dimen name="avatar_size_large">80dp</dimen>
+
+    <!-- Text sizes -->
+    <dimen name="text_size_title">20sp</dimen>
+    <dimen name="text_size_subtitle">16sp</dimen>
+    <dimen name="text_size_body">14sp</dimen>
+    <dimen name="text_size_caption">12sp</dimen>
+
+    <!-- Button dimensions -->
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="button_corner_radius">24dp</dimen>
+
+    <!-- Chat dimensions -->
+    <dimen name="chat_bubble_corner">16dp</dimen>
+    <dimen name="chat_bubble_max_width">280dp</dimen>
+    <dimen name="chat_bubble_padding">12dp</dimen>
+    <dimen name="chat_input_height">48dp</dimen>
+    <dimen name="chat_send_button_size">48dp</dimen>
+    <dimen name="chat_header_height">56dp</dimen>
+    <dimen name="chat_info_card_image_size">56dp</dimen>
+    <dimen name="chat_quick_action_margin">8dp</dimen>
+
+    <!-- Badge -->
+    <dimen name="badge_padding_horizontal">8dp</dimen>
+    <dimen name="badge_padding_vertical">4dp</dimen>
+    <dimen name="badge_corner_radius">12dp</dimen>
+
+    <!-- Splash -->
+    <dimen name="splash_lottie_size">200dp</dimen>
+    <dimen name="text_size_app_name">32sp</dimen>
+
+    <!-- Login -->
+    <dimen name="login_logo_size">120dp</dimen>
+    <dimen name="login_button_width">240dp</dimen>
+    <dimen name="login_button_margin_top">48dp</dimen>
+
+    <!-- Item Details -->
+    <dimen name="detail_image_height">300dp</dimen>
+
+    <!-- Add/Edit Item -->
+    <dimen name="photo_picker_size">120dp</dimen>
+    <dimen name="description_min_height">120dp</dimen>
+
+    <!-- My Item Card -->
+    <dimen name="my_item_image_size">100dp</dimen>
+
+    <!-- Profile / Onboarding -->
+    <dimen name="profile_photo_size">120dp</dimen>
+    <dimen name="profile_stat_size">64dp</dimen>
+
+    <!-- Request Card -->
+    <dimen name="request_image_size">80dp</dimen>
+
+    <!-- Rating -->
+    <dimen name="rating_avatar_size">96dp</dimen>
+    <dimen name="rating_star_size">48dp</dimen>
+
+    <!-- Map -->
+    <dimen name="map_info_window_padding">8dp</dimen>
+</resources>

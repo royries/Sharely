@@ -1,0 +1,59 @@
+dev.sharely.app-play-services-basement-18.9.0-0 C:\Users\royri\.gradle\caches\8.9\transforms\02f77e4559439fc48104fd3fbec860f1\transformed\play-services-basement-18.9.0\res
+dev.sharely.app-ads-adservices-java-1.1.0-beta11-1 C:\Users\royri\.gradle\caches\8.9\transforms\050490982c74333998c605a57f73664f\transformed\ads-adservices-java-1.1.0-beta11\res
+dev.sharely.app-coordinatorlayout-1.1.0-2 C:\Users\royri\.gradle\caches\8.9\transforms\07a481e41b19a6ada5b6aa08be4980ec\transformed\coordinatorlayout-1.1.0\res
+dev.sharely.app-play-services-auth-21.3.0-3 C:\Users\royri\.gradle\caches\8.9\transforms\08c32551c91af18054f1aed2fcd25930\transformed\play-services-auth-21.3.0\res
+dev.sharely.app-drawerlayout-1.1.1-4 C:\Users\royri\.gradle\caches\8.9\transforms\0d0b4a3b9661533684d0a8e69bc5a0a0\transformed\drawerlayout-1.1.1\res
+dev.sharely.app-datastore-core-release-5 C:\Users\royri\.gradle\caches\8.9\transforms\11c2c26029a818c19640b5270ea605ec\transformed\datastore-core-release\res
+dev.sharely.app-swiperefreshlayout-1.1.0-6 C:\Users\royri\.gradle\caches\8.9\transforms\1c6db2a9e54093f4940d165c24b42453\transformed\swiperefreshlayout-1.1.0\res
+dev.sharely.app-material-1.12.0-7 C:\Users\royri\.gradle\caches\8.9\transforms\1e79786ca42e9f7f1d644815da6fc82f\transformed\material-1.12.0\res
+dev.sharely.app-lifecycle-process-2.6.2-8 C:\Users\royri\.gradle\caches\8.9\transforms\30572d59df9ee734fccacf8090570816\transformed\lifecycle-process-2.6.2\res
+dev.sharely.app-browser-1.4.0-9 C:\Users\royri\.gradle\caches\8.9\transforms\31c193a6dba541bdef88408827d85240\transformed\browser-1.4.0\res
+dev.sharely.app-lifecycle-viewmodel-2.6.2-10 C:\Users\royri\.gradle\caches\8.9\transforms\40267be985bed9501f4fdac07d54f82d\transformed\lifecycle-viewmodel-2.6.2\res
+dev.sharely.app-credentials-play-services-auth-1.3.0-11 C:\Users\royri\.gradle\caches\8.9\transforms\4114d2d4b0973cd8b495e817709c28e4\transformed\credentials-play-services-auth-1.3.0\res
+dev.sharely.app-appcompat-resources-1.7.0-12 C:\Users\royri\.gradle\caches\8.9\transforms\44f59b75ffff04160c055ed916ff452e\transformed\appcompat-resources-1.7.0\res
+dev.sharely.app-core-common-2.0.3-13 C:\Users\royri\.gradle\caches\8.9\transforms\461a9f3dcda71d1d2597c2977cebb141\transformed\core-common-2.0.3\res
+dev.sharely.app-viewpager2-1.1.0-beta02-14 C:\Users\royri\.gradle\caches\8.9\transforms\47c8b39aca29cbbc7b6ed6d52aa07927\transformed\viewpager2-1.1.0-beta02\res
+dev.sharely.app-activity-1.9.3-15 C:\Users\royri\.gradle\caches\8.9\transforms\4b208717bf89f8926a6bda48c438882b\transformed\activity-1.9.3\res
+dev.sharely.app-media-1.0.0-16 C:\Users\royri\.gradle\caches\8.9\transforms\4bc6dfd881d209fcf57aae5f9e50b20f\transformed\media-1.0.0\res
+dev.sharely.app-cardview-1.0.0-17 C:\Users\royri\.gradle\caches\8.9\transforms\58df8ed862880eae86d1d763b0fbe71c\transformed\cardview-1.0.0\res
+dev.sharely.app-core-ktx-1.15.0-18 C:\Users\royri\.gradle\caches\8.9\transforms\60601a1b553d9e3c97fe6a6139e2dd1e\transformed\core-ktx-1.15.0\res
+dev.sharely.app-lifecycle-viewmodel-ktx-2.6.2-19 C:\Users\royri\.gradle\caches\8.9\transforms\7b477e4e139f03191a156bfb960c0f45\transformed\lifecycle-viewmodel-ktx-2.6.2\res
+dev.sharely.app-datastore-release-20 C:\Users\royri\.gradle\caches\8.9\transforms\7dd37526e9bd07f51cdf8b864552c943\transformed\datastore-release\res
+dev.sharely.app-firebase-common-22.0.1-21 C:\Users\royri\.gradle\caches\8.9\transforms\80d8e38e31753725e6dd69598b5704c6\transformed\firebase-common-22.0.1\res
+dev.sharely.app-appcompat-1.7.0-22 C:\Users\royri\.gradle\caches\8.9\transforms\819639502e0cacb9a67432c38e3cd6bf\transformed\appcompat-1.7.0\res
+dev.sharely.app-profileinstaller-1.4.0-23 C:\Users\royri\.gradle\caches\8.9\transforms\8a0c4bc47a257100e2b44dd7839100f5\transformed\profileinstaller-1.4.0\res
+dev.sharely.app-emoji2-1.3.0-24 C:\Users\royri\.gradle\caches\8.9\transforms\8d1850b58f824b88e607cd681f43b85e\transformed\emoji2-1.3.0\res
+dev.sharely.app-savedstate-1.2.1-25 C:\Users\royri\.gradle\caches\8.9\transforms\8d350934bb0b45252108085f492c036a\transformed\savedstate-1.2.1\res
+dev.sharely.app-credentials-1.3.0-26 C:\Users\royri\.gradle\caches\8.9\transforms\91959e946fe29c23c180452064777857\transformed\credentials-1.3.0\res
+dev.sharely.app-constraintlayout-2.2.0-27 C:\Users\royri\.gradle\caches\8.9\transforms\a0d97f183ee7990e3bef18d4a7f21a52\transformed\constraintlayout-2.2.0\res
+dev.sharely.app-datastore-preferences-release-28 C:\Users\royri\.gradle\caches\8.9\transforms\a2d40398fd687a236fd5b0b805095104\transformed\datastore-preferences-release\res
+dev.sharely.app-transition-1.5.0-29 C:\Users\royri\.gradle\caches\8.9\transforms\a40dbbdb45f994412b972a1d8749d92e\transformed\transition-1.5.0\res
+dev.sharely.app-firebase-ui-auth-9.0.0-30 C:\Users\royri\.gradle\caches\8.9\transforms\a6163b16884536bdf3b89e4539ea6d3a\transformed\firebase-ui-auth-9.0.0\res
+dev.sharely.app-customview-poolingcontainer-1.0.0-31 C:\Users\royri\.gradle\caches\8.9\transforms\a693701754e837a35b28228a41e1485b\transformed\customview-poolingcontainer-1.0.0\res
+dev.sharely.app-lifecycle-runtime-2.6.2-32 C:\Users\royri\.gradle\caches\8.9\transforms\b06a3ae5024c367448e34bb27fa40dbc\transformed\lifecycle-runtime-2.6.2\res
+dev.sharely.app-core-1.15.0-33 C:\Users\royri\.gradle\caches\8.9\transforms\b19b48d9bf9176dfebdd158a74523005\transformed\core-1.15.0\res
+dev.sharely.app-lifecycle-livedata-2.6.2-34 C:\Users\royri\.gradle\caches\8.9\transforms\b9a37bbe70c4271bfa4ab7ea1898a2b6\transformed\lifecycle-livedata-2.6.2\res
+dev.sharely.app-startup-runtime-1.1.1-35 C:\Users\royri\.gradle\caches\8.9\transforms\bd9a20e8e039ae8aa8688f3184e955b8\transformed\startup-runtime-1.1.1\res
+dev.sharely.app-lifecycle-service-2.6.2-36 C:\Users\royri\.gradle\caches\8.9\transforms\c02e9d46415c655ae300c4275e378a13\transformed\lifecycle-service-2.6.2\res
+dev.sharely.app-play-services-base-18.9.0-37 C:\Users\royri\.gradle\caches\8.9\transforms\c3430b49649e2f82724818d2d119cb48\transformed\play-services-base-18.9.0\res
+dev.sharely.app-annotation-experimental-1.4.1-38 C:\Users\royri\.gradle\caches\8.9\transforms\c524ac12fa73d4a4d0667b21dd8545a2\transformed\annotation-experimental-1.4.1\res
+dev.sharely.app-emoji2-views-helper-1.3.0-39 C:\Users\royri\.gradle\caches\8.9\transforms\ca5aec2ffb2bd821213da1d259c82ad9\transformed\emoji2-views-helper-1.3.0\res
+dev.sharely.app-play-services-maps-19.0.0-40 C:\Users\royri\.gradle\caches\8.9\transforms\cb1940b59e9226f3cb5c6e7ca99874e7\transformed\play-services-maps-19.0.0\res
+dev.sharely.app-datastore-preferences-core-release-41 C:\Users\royri\.gradle\caches\8.9\transforms\d23cc5bd95da01f71af9979e113cfaa1\transformed\datastore-preferences-core-release\res
+dev.sharely.app-glide-4.16.0-42 C:\Users\royri\.gradle\caches\8.9\transforms\d3ccddce6d24431bd2ba8783bae15b6c\transformed\glide-4.16.0\res
+dev.sharely.app-lifecycle-viewmodel-savedstate-2.6.2-43 C:\Users\royri\.gradle\caches\8.9\transforms\d6153cabdcc752418222747e2efd9c6c\transformed\lifecycle-viewmodel-savedstate-2.6.2\res
+dev.sharely.app-core-runtime-2.2.0-44 C:\Users\royri\.gradle\caches\8.9\transforms\d98f83fd38110acc972549dca9deec17\transformed\core-runtime-2.2.0\res
+dev.sharely.app-lifecycle-livedata-core-2.6.2-45 C:\Users\royri\.gradle\caches\8.9\transforms\db9ef4418f1aebb4b2626c701a65e209\transformed\lifecycle-livedata-core-2.6.2\res
+dev.sharely.app-recyclerview-1.3.2-46 C:\Users\royri\.gradle\caches\8.9\transforms\df9907982ba4532d731d13daa65f86fb\transformed\recyclerview-1.3.2\res
+dev.sharely.app-ads-adservices-1.1.0-beta11-47 C:\Users\royri\.gradle\caches\8.9\transforms\e8a9e7aaac3853b3cadfe31a17d81473\transformed\ads-adservices-1.1.0-beta11\res
+dev.sharely.app-lottie-6.6.2-48 C:\Users\royri\.gradle\caches\8.9\transforms\f4223f594099d0988627cf17bb6e2c39\transformed\lottie-6.6.2\res
+dev.sharely.app-tracing-1.2.0-49 C:\Users\royri\.gradle\caches\8.9\transforms\fbe25dd95b1d85042a33c3ddf13418d9\transformed\tracing-1.2.0\res
+dev.sharely.app-fragment-1.5.7-50 C:\Users\royri\.gradle\caches\8.9\transforms\febf012af587f7cb34100a5c2ff32cf2\transformed\fragment-1.5.7\res
+dev.sharely.app-pngs-51 C:\Users\royri\Downloads\Sharely-android-clean (1)\app\build\generated\res\pngs\debug
+dev.sharely.app-res-52 C:\Users\royri\Downloads\Sharely-android-clean (1)\app\build\generated\res\processDebugGoogleServices
+dev.sharely.app-resValues-53 C:\Users\royri\Downloads\Sharely-android-clean (1)\app\build\generated\res\resValues\debug
+dev.sharely.app-packageDebugResources-54 C:\Users\royri\Downloads\Sharely-android-clean (1)\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+dev.sharely.app-packageDebugResources-55 C:\Users\royri\Downloads\Sharely-android-clean (1)\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+dev.sharely.app-debug-56 C:\Users\royri\Downloads\Sharely-android-clean (1)\app\build\intermediates\merged_res\debug\mergeDebugResources
+dev.sharely.app-debug-57 C:\Users\royri\Downloads\Sharely-android-clean (1)\app\src\debug\res
+dev.sharely.app-main-58 C:\Users\royri\Downloads\Sharely-android-clean (1)\app\src\main\res

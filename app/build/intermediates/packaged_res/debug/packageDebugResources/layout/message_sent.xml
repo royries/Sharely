@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/default_padding"
+    android:paddingVertical="@dimen/tiny_padding">
+
+    <LinearLayout
+        android:id="@+id/msgSent_FRAME_bubble"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxWidth="@dimen/chat_bubble_max_width"
+        android:background="@drawable/bg_chat_sent"
+        android:orientation="vertical"
+        android:padding="@dimen/chat_bubble_padding"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/msgSent_LBL_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/chat_sent_text"
+            android:textSize="@dimen/text_size_body"
+            tools:text="Hey Sarah, is the mower still available?" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/msgSent_LBL_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginTop="@dimen/tiny_padding"
+            android:textColor="@color/chat_sent_text"
+            android:textSize="@dimen/text_size_caption"
+            android:alpha="0.7"
+            tools:text="10:42 AM" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

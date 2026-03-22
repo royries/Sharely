@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "dev.sharely.app-mergeDebugResources-54:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\royri\\.gradle\\caches\\8.9\\transforms\\819639502e0cacb9a67432c38e3cd6bf\\transformed\\appcompat-1.7.0\\res\\values-port\\values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}

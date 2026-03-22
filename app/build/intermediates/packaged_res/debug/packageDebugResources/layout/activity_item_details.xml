@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    tools:context=".ItemDetailsActivity">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/details_scroll"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/details_BTN_request"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Item photo -->
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/details_IMG_photo"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/detail_image_height"
+                android:scaleType="centerCrop"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <!-- Back button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/details_BTN_back"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/small_padding"
+                app:icon="@drawable/ic_back"
+                app:iconTint="@color/text_primary"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <!-- Title -->
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/details_LBL_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/default_padding"
+                android:layout_marginTop="@dimen/default_padding"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/text_size_title"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/details_IMG_photo"
+                tools:text="DeWalt 20V Max Cordless Drill" />
+
+            <!-- Availability badge -->
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/details_LBL_availability"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/default_padding"
+                android:layout_marginTop="@dimen/small_padding"
+                android:background="@drawable/bg_availability_badge"
+                android:paddingHorizontal="@dimen/badge_padding_horizontal"
+                android:paddingVertical="@dimen/badge_padding_vertical"
+                android:text="@string/available_now"
+                android:textColor="@color/primary"
+                android:textSize="@dimen/text_size_caption"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/details_LBL_title"
+                tools:text="Available Now" />
+
+            <!-- Owner section -->
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/details_IMG_ownerAvatar"
+                android:layout_width="@dimen/avatar_size"
+                android:layout_height="@dimen/avatar_size"
+                android:layout_marginStart="@dimen/default_padding"
+                android:layout_marginTop="@dimen/default_padding"
+                android:src="@drawable/unavailable_photo"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/details_LBL_availability" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/details_LBL_ownerName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/small_padding"
+                android:layout_marginEnd="@dimen/default_padding"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/text_size_subtitle"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@id/details_LBL_ownerRating"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/details_IMG_ownerAvatar"
+                app:layout_constraintTop_toTopOf="@id/details_IMG_ownerAvatar"
+                tools:text="Sarah M." />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/details_LBL_ownerRating"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/small_padding"
+                android:layout_marginEnd="@dimen/default_padding"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_size_caption"
+                app:layout_constraintBottom_toBottomOf="@id/details_IMG_ownerAvatar"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/details_IMG_ownerAvatar"
+                app:layout_constraintTop_toBottomOf="@id/details_LBL_ownerName"
+                tools:text="4.8 - 12 lends" />
+
+            <!-- Divider -->
+            <View
+                android:id="@+id/details_divider"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginHorizontal="@dimen/default_padding"
+                android:layout_marginTop="@dimen/default_padding"
+                android:background="@color/divider"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/details_IMG_ownerAvatar" />
+
+            <!-- Description label -->
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/details_LBL_descriptionLabel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/default_padding"
+                android:layout_marginTop="@dimen/default_padding"
+                android:text="@string/description"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/text_size_subtitle"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/details_divider"
+                tools:text="Description" />
+
+            <!-- Description text -->
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/details_LBL_description"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/default_padding"
+                android:layout_marginTop="@dimen/small_padding"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_size_body"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/details_LBL_descriptionLabel"
+                tools:text="Powerful cordless drill perfect for home DIY projects." />
+
+            <!-- Pickup notes label -->
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/details_LBL_pickupLabel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/default_padding"
+                android:layout_marginTop="@dimen/default_padding"
+                android:text="@string/pickup_notes"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/text_size_subtitle"
+                android:textStyle="bold"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/details_LBL_description"
+                tools:text="Pickup Notes" />
+
+            <!-- Pickup notes text -->
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/details_LBL_pickupNotes"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/default_padding"
+                android:layout_marginTop="@dimen/small_padding"
+                android:layout_marginBottom="@dimen/default_padding"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_size_body"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/details_LBL_pickupLabel"
+                tools:text="Available for pickup after 5pm weekdays" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Bottom request button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/details_BTN_request"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/button_height"
+        android:layout_marginHorizontal="@dimen/default_margin"
+        android:layout_marginBottom="@dimen/default_margin"
+        android:backgroundTint="@color/primary"
+        android:text="@string/request_to_borrow"
+        android:textColor="@color/text_on_primary"
+        app:cornerRadius="@dimen/button_corner_radius"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:text="Request to Borrow" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

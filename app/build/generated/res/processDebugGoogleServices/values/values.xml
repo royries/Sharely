@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">1071385798410-uj6h8q95ism4thu090vgriccupv2dnn7.apps.googleusercontent.com</string>
+    <string name="firebase_database_url" translatable="false">https://sharely-76fda-default-rtdb.europe-west1.firebasedatabase.app</string>
+    <string name="gcm_defaultSenderId" translatable="false">1071385798410</string>
+    <string name="google_api_key" translatable="false">AIzaSyA8wwR2-57-H5ZntYTnG_ykJLKunGgoWzw</string>
+    <string name="google_app_id" translatable="false">1:1071385798410:android:8abf2302af151679d63cf3</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyA8wwR2-57-H5ZntYTnG_ykJLKunGgoWzw</string>
+    <string name="google_storage_bucket" translatable="false">sharely-76fda.firebasestorage.app</string>
+    <string name="project_id" translatable="false">sharely-76fda</string>
+</resources>

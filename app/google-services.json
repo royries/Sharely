@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1071385798410",
+    "firebase_url": "https://sharely-76fda-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "sharely-76fda",
+    "storage_bucket": "sharely-76fda.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1071385798410:android:8abf2302af151679d63cf3",
+        "android_client_info": {
+          "package_name": "dev.sharely.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1071385798410-37tjmb1ksmp45e89f4vtj4k6j9da1c6s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "dev.sharely.app",
+            "certificate_hash": "9ae4c6f6b684017a97f338d4c06d1a1452ec651d"
+          }
+        },
+        {
+          "client_id": "1071385798410-uj6h8q95ism4thu090vgriccupv2dnn7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8wwR2-57-H5ZntYTnG_ykJLKunGgoWzw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1071385798410-uj6h8q95ism4thu090vgriccupv2dnn7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
